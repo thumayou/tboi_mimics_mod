@@ -1,0 +1,112 @@
+<entities anm2root="gfx/" version ="5" deathanm2="gfx/death.anm2">
+    <entity anm2path="red_mimic.anm2"
+    portrait="0"
+    name="Red mimic" 
+    id ="678" 
+    variant="3"
+    baseHP="30"
+    collisionDamage="1"
+    collisionMass="100"
+    collisionRadius="20"
+    friction="1"
+    numGridCollisionPoints="8"
+    shadowSize="12"
+    champion="0"
+    mass="10"
+    boss="0"
+    stageHP="0">
+    <bestiary anim="Idle" transform = "0,0,1" ></bestiary>
+    </entity >
+
+ <entity anm2path="normal_mimic.anm2"
+    portrait="0"
+    name="Normal mimic" 
+    id ="678" 
+    variant="1"
+    baseHP="30"
+    collisionDamage="1"
+    collisionMass="100"
+    collisionRadius="20"
+    friction="1"
+    numGridCollisionPoints="8"
+    shadowSize="12"
+    champion="0"
+    mass="10"
+    boss="0"
+    stageHP="0">
+    <bestiary anim="Idle" transform = "0,0,1" ></bestiary>
+  </entity>
+
+<entity anm2path="golden_mimic.anm2"
+    portrait="0"
+    name="Golden mimic" 
+    id ="678" 
+    variant="2"
+    baseHP="30"
+    collisionDamage="1"
+    collisionMass="100"
+    collisionRadius="20"
+    friction="1"
+    numGridCollisionPoints="8"
+    shadowSize="12"
+    champion="0"
+    mass="10"
+    boss="0"
+    stageHP="0">
+    <bestiary anim="Idle" transform = "0,0,1" ></bestiary>
+    </entity>
+ <entity anm2path="spiked_mimic.anm2"
+    portrait="0"
+    name="Spiked mimic" 
+    id ="678" 
+    variant="4"
+    baseHP="30"
+    collisionDamage="1"
+    collisionMass="100"
+    collisionRadius="20"
+    friction="1"
+    numGridCollisionPoints="8"
+    shadowSize="12"
+    champion="0"
+    mass="10"
+    boss="0"
+    stageHP="0">
+    <bestiary anim="Idle" transform = "0,0,1" ></bestiary>
+    </entity>
+ <entity anm2path="eternal_mimic.anm2"
+    portrait="0"
+    name="Eternal mimic" 
+    id ="678" 
+    variant="5"
+    baseHP="30"
+    collisionDamage="1"
+    collisionMass="100"
+    collisionRadius="20"
+    friction="1"
+    numGridCollisionPoints="8"
+    shadowSize="12"
+    champion="0"
+    boss="0"
+    mass="10"
+    stageHP="0">
+    <bestiary anim="Idle" transform = "0,0,1" ></bestiary>
+ </entity>
+ <entity anm2path="mega_mimic.anm2"
+    portrait="0"
+    name="Mega mimic" 
+    id ="678" 
+    variant="6"
+    baseHP="60"
+    collisionDamage="1"
+    collisionMass="100"
+    collisionRadius="20"
+    friction="1"
+    numGridCollisionPoints="8"
+    shadowSize="12"
+    mass="10"
+    champion="0"
+    boss="1"
+    stageHP="0">
+  <bestiary anim="Idle" transform = "0,0,1" > </bestiary>
+ </entity>
+</entities>
